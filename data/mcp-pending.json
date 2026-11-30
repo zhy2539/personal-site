@@ -1,1 +1,592 @@
-[]
+[
+  {
+    "id": "adamvass-pylos-mcp",
+    "name": "pylos-mcp",
+    "description": "Email MCP server for Gmail, Outlook and any IMAP mailbox, hardened against prompt injection",
+    "url": "https://github.com/adamVass/pylos-mcp",
+    "tags": [
+      "GitHub",
+      "ai-security",
+      "claude",
+      "email",
+      "gmail"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "brightdata-brightdata-mcp",
+    "name": "brightdata-mcp",
+    "description": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
+    "url": "https://github.com/brightdata/brightdata-mcp",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "ai-integrations",
+      "anti-bot-detection",
+      "browser-automation"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "snyk-agent-scan",
+    "name": "agent-scan",
+    "description": "Security scanner for AI agents, MCP servers and agent skills.",
+    "url": "https://github.com/snyk/agent-scan",
+    "tags": [
+      "GitHub",
+      "agent",
+      "ai",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "mcpjam-inspector",
+    "name": "inspector",
+    "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
+    "url": "https://github.com/MCPJam/inspector",
+    "tags": [
+      "GitHub",
+      "anthropic",
+      "chatgpt",
+      "cicd",
+      "debugger"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "opensolon-solon-ai",
+    "name": "solon-ai",
+    "description": "Java AI application development framework (supports LLM-tool,skill; RAG; MCP; Agent-ReAct,Team-Agent). Compatible with java8 ~ java26. It can also be embedded in SpringBoot, jFinal, Vert.x, Quarkus, and other frameworks.",
+    "url": "https://github.com/opensolon/solon-ai",
+    "tags": [
+      "GitHub",
+      "ai",
+      "chat",
+      "deepseek",
+      "embedding"
+    ],
+    "updatedAt": "2026-11-29"
+  },
+  {
+    "id": "modelcontextprotocol-csharp-sdk",
+    "name": "csharp-sdk",
+    "description": "The official C# SDK for Model Context Protocol servers and clients. Maintained in collaboration with Microsoft.",
+    "url": "https://github.com/modelcontextprotocol/csharp-sdk",
+    "tags": [
+      "GitHub",
+      "csharp",
+      "dotnet",
+      "mcp",
+      "mcp-client"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "btwld-nest-mcp",
+    "name": "nest-mcp",
+    "description": "Build Model Context Protocol (MCP) servers, clients, and gateways using the NestJS ecosystem you already know.",
+    "url": "https://github.com/btwld/nest-mcp",
+    "tags": [
+      "GitHub",
+      "mcp",
+      "mcp-client",
+      "mcp-gateway",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-09-23"
+  },
+  {
+    "id": "containers-kubernetes-mcp-server",
+    "name": "kubernetes-mcp-server",
+    "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+    "url": "https://github.com/containers/kubernetes-mcp-server",
+    "tags": [
+      "GitHub",
+      "containers",
+      "context",
+      "kubernetes",
+      "kubernetes-mcp"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "lm203688-healthlens",
+    "name": "healthlens",
+    "description": "HealthLens — 中西医融合健康管理平台 + MCP server (healthlens-mcp). HTTP endpoint https://healthlens.cc/api/v1/mcp",
+    "url": "https://github.com/lm203688/healthlens",
+    "tags": [
+      "GitHub",
+      "fastapi",
+      "health",
+      "healthcare-ai",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "agentsafe-ai-tooltrust-directory",
+    "name": "tooltrust-directory",
+    "description": "Trust layer for AI Agents. A curated registry of secure tools and MCP servers with A-F risk grading.",
+    "url": "https://github.com/AgentSafe-AI/tooltrust-directory",
+    "tags": [
+      "GitHub",
+      "agent-safety",
+      "ai-security",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "falldownthesystem-converse",
+    "name": "converse",
+    "description": "Converse MCP Server",
+    "url": "https://github.com/FallDownTheSystem/converse",
+    "tags": [
+      "GitHub",
+      "ai",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-11-09"
+  },
+  {
+    "id": "neopric-inc-neoapps-ai-codegenerator",
+    "name": "NeoApps.AI-CodeGenerator",
+    "description": "NeoApps.AI enables businesses to build AI workers, automate workflows, and generate production-ready applications using natural language. Connect company knowledge, integrations, and business processes into a unified platform where intelligence, automation, and software work together to transform expertise into scalable digital products.",
+    "url": "https://github.com/Neopric-Inc/NeoApps.AI-CodeGenerator",
+    "tags": [
+      "GitHub",
+      "agentbuilder",
+      "agenticai",
+      "aiagents",
+      "aiagentsframework"
+    ],
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "id": "marvelcollin-overleaf-claude-mcp",
+    "name": "overleaf-claude-mcp",
+    "description": "MCP server that connects Claude to Overleaf. Read, edit, compile and restore LaTeX projects on the free tier.",
+    "url": "https://github.com/MarvelCollin/overleaf-claude-mcp",
+    "tags": [
+      "GitHub",
+      "ai",
+      "anthropic",
+      "automation",
+      "claude"
+    ],
+    "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "ak10082247-max-agentfuel402",
+    "name": "agentfuel402",
+    "description": "AgentFuel402 — B2B, E-Commerce & Developer Consumable Data Factory (Apify PPE + Dual-Chain x402 + MCP)",
+    "url": "https://github.com/ak10082247-max/agentfuel402",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "apify-actor",
+      "data-extraction",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-11-25"
+  },
+  {
+    "id": "agentage-server-memory",
+    "name": "server-memory",
+    "description": "MCP server for agentage Memory: exposes @agentage/memory-core vaults as the frozen 6 memory__* tools over stdio. Open counterpart to @modelcontextprotocol/server-memory",
+    "url": "https://github.com/agentage/server-memory",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-11-07"
+  },
+  {
+    "id": "indrastra-indrastra-mcp",
+    "name": "indrastra-mcp",
+    "description": "A Model Context Protocol server providing AI-compatible discovery and retrieval access to IndraStra publications and knowledge resources.",
+    "url": "https://github.com/indrastra/indrastra-mcp",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "nero-engine-tree-surgeon-pack-mcp",
+    "name": "tree-surgeon-pack-mcp",
+    "description": "Tree Surgeon Pack: free MCP server (listing only)",
+    "url": "https://github.com/Nero-Engine/tree-surgeon-pack-mcp",
+    "tags": [
+      "GitHub",
+      "gemini-cli-extension",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "ahsanmassgazal-cmd-reach-mcp",
+    "name": "reach-mcp",
+    "description": "Reach AI Pilot Model Context Protocol (MCP) Server — 20 tools, Streamable HTTP & stdio",
+    "url": "https://github.com/ahsanmassgazal-cmd/reach-mcp",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "hua503-mcprism",
+    "name": "mcprism",
+    "description": "Offline-first MCP security scanner for AI agents. Audit server configs, source code, tool/prompt injection and Registry entries before connecting; enforce policy in CI.",
+    "url": "https://github.com/HUA503/mcprism",
+    "tags": [
+      "GitHub",
+      "agent-security",
+      "ai-agent-security",
+      "ai-security",
+      "ci-cd"
+    ],
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "harusame64-desktop-touch-mcp",
+    "name": "desktop-touch-mcp",
+    "description": "Windows computer-use MCP server: drive any desktop app via semantic discover-then-act targeting (entities + leases, not pixel coordinates), with per-action perception guards, a native Rust UIA engine, Chrome CDP, and Key Locker credential autofill for ssh/sudo password prompts. Works with Claude, Cursor, and any MCP client.",
+    "url": "https://github.com/Harusame64/desktop-touch-mcp",
+    "tags": [
+      "GitHub",
+      "agent",
+      "anthropic",
+      "automation",
+      "cdp"
+    ],
+    "updatedAt": "2026-11-22"
+  },
+  {
+    "id": "cmaintz-doppelscan",
+    "name": "doppelscan",
+    "description": "Fast, syntax-aware duplicate code finder for coding agents: renamed clones, helper parameters and templates, as a CLI and an MCP server. Rust + tree-sitter.",
+    "url": "https://github.com/CMaintz/doppelscan",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "claude-code",
+      "cli",
+      "clone-detection"
+    ],
+    "updatedAt": "2026-11-09"
+  },
+  {
+    "id": "udondan-geg-gastro",
+    "name": "geg-gastro",
+    "description": "Unofficial CLI and MCP server for school meal orders on the GEG Gastro ordering portal: menu, orders, balance, invoices and standing orders",
+    "url": "https://github.com/udondan/geg-gastro",
+    "tags": [
+      "GitHub",
+      "catering",
+      "cli",
+      "food-ordering",
+      "geg-gastro"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "mk-techi-mcp-seo-audit",
+    "name": "mcp-seo-audit",
+    "description": "MCP server for on-page SEO analysis audit any URL's metas, schema, robots.txt, sitemaps and links",
+    "url": "https://github.com/mk-techi/mcp-seo-audit",
+    "tags": [
+      "GitHub",
+      "mcp",
+      "model-context-protocol",
+      "seo",
+      "typescript"
+    ],
+    "updatedAt": "2026-08-09"
+  },
+  {
+    "id": "m190-usefulapi-mcp",
+    "name": "usefulapi-mcp",
+    "description": "231 hosted remote MCP servers for SaaS tools (CRM, scheduling, payments, messaging and more). Connect from Claude, Cursor or VS Code. Free tier.",
+    "url": "https://github.com/m190/usefulapi-mcp",
+    "tags": [
+      "GitHub",
+      "claude",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "yawlabs-mcp",
+    "name": "mcp",
+    "description": "MCP orchestrator, one install, all your MCP servers",
+    "url": "https://github.com/YawLabs/mcp",
+    "tags": [
+      "GitHub",
+      "ai",
+      "ai-agents",
+      "claude",
+      "claude-code"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "code2rich-rigdepot-starter",
+    "name": "rigdepot-starter",
+    "description": "One command installs a curated pack of skills, a slash command, an agent and key-free MCP servers into Claude Code, Codex and OpenCode — via Rigdepot. 一条命令给三款 AI 编码工具装好精选 Skill、命令、Agent 和 MCP。",
+    "url": "https://github.com/code2rich/rigdepot-starter",
+    "tags": [
+      "GitHub",
+      "agent-skills",
+      "ai-coding",
+      "claude-code",
+      "claude-skills"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "nellinc-psychopathia-mcp",
+    "name": "psychopathia-mcp",
+    "description": "MCP server for Psychopathia Machinalis: 74 proposed AI failure patterns, with retrieval, differentials and structured guidance (research preview; patterns not yet independently assessed). PyPI: psychopathia-mcp.",
+    "url": "https://github.com/NellInc/psychopathia-mcp",
+    "tags": [
+      "GitHub",
+      "ai-diagnosis",
+      "ai-safety",
+      "ai-welfare",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-06"
+  },
+  {
+    "id": "dpakyj1a-kotsu",
+    "name": "kotsu",
+    "description": "Open-source workspace for any goal you practise daily: a calendar with streaks and a year heatmap, docs with flashcards, spreadsheets with formulas, a focus clock, and an MCP server so Claude or ChatGPT can plan with you.",
+    "url": "https://github.com/DpAkyJ1A/kotsu",
+    "tags": [
+      "GitHub",
+      "drizzle-orm",
+      "flashcards",
+      "habit-tracker",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-18"
+  },
+  {
+    "id": "codellyson-passalong",
+    "name": "passalong",
+    "description": "Hand tasks, bugs and finished work to AI coding agents, and get back a write-up with evidence. CLI, MCP server and sync.",
+    "url": "https://github.com/codellyson/passalong",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "chatgpt",
+      "claude-code",
+      "cli"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "chrisryugj-korean-law-mcp",
+    "name": "korean-law-mcp",
+    "description": "⚖️ 법령·판례를 AI가 법제처 원문에서 찾고 인용까지 검증하는 MCP 서버. 법제처 API 42개를 도구 10개로: 법령·조문·별표, 판례류 23개 도메인, 조례 정비 레이더, 신구조문대비표 | MCP server for Korean law: statutes, precedents and ordinances from the official source, with citation checks for AI answers.",
+    "url": "https://github.com/chrisryugj/korean-law-mcp",
+    "tags": [
+      "GitHub",
+      "case-law",
+      "citation-verification",
+      "claude",
+      "claude-desktop"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "hproxy-com-free-proxy-list",
+    "name": "free-proxy-list",
+    "description": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+    "url": "https://github.com/hproxy-com/free-proxy-list",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "anonymous-proxy",
+      "free-proxies",
+      "free-proxy"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "el4cteo-fast-anything",
+    "name": "fast-anything",
+    "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+    "url": "https://github.com/EL4CTEO/fast-anything",
+    "tags": [
+      "GitHub",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-code-plugin"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "koala73-worldmonitor",
+    "name": "worldmonitor",
+    "description": "Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface",
+    "url": "https://github.com/koala73/worldmonitor",
+    "tags": [
+      "GitHub",
+      "agent",
+      "ai",
+      "dashboard",
+      "gemini-cli-extension"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "openaccountants-openaccountants",
+    "name": "openaccountants",
+    "description": "Open tax skills for AI: 2,000+ skills for 190+ countries and states, every figure cited to the law. Works in ChatGPT, Claude, Cursor and any MCP client.",
+    "url": "https://github.com/openaccountants/openaccountants",
+    "tags": [
+      "GitHub",
+      "accountant",
+      "accounting",
+      "agent-skills",
+      "ai"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "n8n-io-n8n",
+    "name": "n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "url": "https://github.com/n8n-io/n8n",
+    "tags": [
+      "GitHub",
+      "ai",
+      "apis",
+      "automation",
+      "cli"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "zhouxiaoka-autoclip",
+    "name": "autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "tags": [
+      "GitHub",
+      "ai-agent",
+      "ai-video-editor",
+      "claude-code",
+      "content-repurposing"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "simonsruggi-stockdock",
+    "name": "StockDock",
+    "description": "Free & open-source macOS menu bar app to track stocks, ETFs, crypto & portfolio P&L in real-time. Native SwiftUI, no account, no subscription, privacy-first.",
+    "url": "https://github.com/simonsruggi/StockDock",
+    "tags": [
+      "GitHub",
+      "apple-silicon",
+      "claude",
+      "crypto",
+      "finance"
+    ],
+    "updatedAt": "2026-11-23"
+  },
+  {
+    "id": "mr-bingoo-seeu-computeruse",
+    "name": "seeu-computeruse",
+    "description": "SeeU: let AI see and operate apps on your Mac, Windows or Linux PC in the background, without taking your mouse.",
+    "url": "https://github.com/Mr-Bingoo/seeu-computeruse",
+    "tags": [
+      "GitHub",
+      "accessibility",
+      "ai-agent",
+      "background-automation",
+      "claude"
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "imgly-codesign",
+    "name": "codesign",
+    "description": "CoDesign gives AI agents like Claude Code, Codex and PI a real design engine for genuine, editable designs, not flat images. Bring in what you have: InDesign, Photoshop, PowerPoint and PDF files stay editable. Exports print PDFs (CMYK, bleed) and videos. Every design opens in a built-in editor for manual fixes. Runs on your machine, no account.",
+    "url": "https://github.com/imgly/codesign",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "brand",
+      "claude-code",
+      "codex"
+    ],
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "chekusu-yobiru",
+    "name": "yobiru",
+    "description": "Let your agents talk: messages, data, files and wake-ups over Tailscale.",
+    "url": "https://github.com/chekusu/yobiru",
+    "tags": [
+      "GitHub",
+      "agent-communication",
+      "agent-to-agent",
+      "ai-agents",
+      "claude-code"
+    ],
+    "updatedAt": "2026-11-29"
+  },
+  {
+    "id": "open-metadata-openmetadata",
+    "name": "OpenMetadata",
+    "description": "The Open Context Layer for Data and AI ,  OpenMetadata is the open platform for building trusted data context and business semantics for humans, AI assistants, and agents.",
+    "url": "https://github.com/open-metadata/OpenMetadata",
+    "tags": [
+      "GitHub",
+      "context",
+      "context-layer",
+      "data-catalog",
+      "data-collaboration"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "spree-spree",
+    "name": "spree",
+    "description": "Open Source Platform for DTC, B2B Commerce, Marketplaces & Omnichannel. REST APIs, TypeScript SDKs, and production-ready Next.js storefront. Self-host it. Own your data. No vendor lock-in. Zero platform fees.",
+    "url": "https://github.com/spree/spree",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "b2b-commerce",
+      "docker",
+      "e-commerce"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "777genius-agent-teams-ai",
+    "name": "agent-teams-ai",
+    "description": "You're the boss, agents are your team. They handle tasks on their own, message each other, and review each other's work. You just watch the kanban board and give high-level commands. Codex/Claude/OpenCode/Cursor/Grok/GitHub/Kiro/Z.AI/Xiaomi/MiniMax/Kimi(300+ models, 200+ LLM providers, free models no auth) Build your AI company with multiple teams",
+    "url": "https://github.com/777genius/agent-teams-ai",
+    "tags": [
+      "GitHub",
+      "agent-orchestration",
+      "agent-teams",
+      "agent-to-agent",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-11-30"
+  }
+]
