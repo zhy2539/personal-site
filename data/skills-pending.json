@@ -1,1 +1,821 @@
-[]
+[
+  {
+    "id": "tharun4743-tk-codestudio",
+    "name": "TK_CodeStudio",
+    "description": "Visual in-browser live editing studio and agent skill for local web apps - edit DOM visually, auto-sync back to source code, and queue structural actions for AI coding agents.",
+    "url": "https://github.com/Tharun4743/TK_CodeStudio",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "ai-agent",
+      "antigravity-skill",
+      "cursor"
+    ],
+    "updatedAt": "2026-11-22"
+  },
+  {
+    "id": "deusyu-translate-book",
+    "name": "translate-book",
+    "description": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",
+    "url": "https://github.com/deusyu/translate-book",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-translation",
+      "book-translation"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "kevinjkc-siie",
+    "name": "siie",
+    "description": "Turn your installed agent skills into a capability registry: plan, route, audit and measure which skill a task actually needs. Python stdlib, no dependencies, no network.",
+    "url": "https://github.com/kevinjkc/siie",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-orchestration"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "marcusudd-uddyssey",
+    "name": "uddyssey",
+    "description": "Agent skills that make your coding agent follow one road: idea, ticket, plan, code. Works with Claude Code, Codex and Cursor.",
+    "url": "https://github.com/marcusudd/uddyssey",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code"
+    ],
+    "updatedAt": "2026-09-15"
+  },
+  {
+    "id": "thanhnguyxnorg-pixelcraft",
+    "name": "Pixelcraft",
+    "description": "Portable Agent Skills for distinctive, evidence-verified UI and rigorous UX across every frontend stack.",
+    "url": "https://github.com/ThanhNguyxnOrg/Pixelcraft",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "accessibility",
+      "agent-skills",
+      "claude-code"
+    ],
+    "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "elpic-molt",
+    "name": "molt",
+    "description": "Portable, self-evolving agent skills with one shared gist. Learn from every run across Claude Code, OpenCode, Codex, Pi, Gemini CLI, and Cursor.",
+    "url": "https://github.com/elpic/molt",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-memory",
+      "agent-skills",
+      "agents"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "mohamadreza-rezaei-content-crew",
+    "name": "content-crew",
+    "description": "One item in. Fact-checked posts, carousels and stories for every brand out. A multi-agent content pipeline skill for Claude Code, Cursor and Codex.",
+    "url": "https://github.com/mohamadreza-rezaei/content-crew",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "carousel"
+    ],
+    "updatedAt": "2026-10-26"
+  },
+  {
+    "id": "amres-1696-chat-liaoji",
+    "name": "chat-liaoji",
+    "description": "聊天僚机（chat-liaoji）：戒掉 AI 查户口与机械反问，快慢双通道极省 Token 的微信日常聊天副驾 Agent Skill",
+    "url": "https://github.com/Amres-1696/chat-liaoji",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agent",
+      "chinese"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "l4ncelotz-tech-me-skills",
+    "name": "tech-me-skills",
+    "description": "Portable Agent Skill for evidence-based software architecture decisions stops LLMs from overengineering. Works with Claude Code, OpenCode, Cursor, Codex & Antigravity.",
+    "url": "https://github.com/L4ncelotz/tech-me-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "adr",
+      "agent-skills",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "id": "gtmwalnut-skillnut",
+    "name": "skillnut",
+    "description": "Skillnut: GTM and Marketing Skills. 41 free Agent Skills for Claude Code, Claude.ai, Cursor and Codex: ICP and target lists, buying signals, cold email, LinkedIn, CRM and RevOps, n8n automation. By GTM Walnut.",
+    "url": "https://github.com/GTMwalnut/skillnut",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "attio"
+    ],
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "tam1r-agent-skills",
+    "name": "agent-skills",
+    "description": "Operate and safely improve Adelante Agent Studio support agents from Codex, Claude Code, Cursor, and other coding agents",
+    "url": "https://github.com/tam1r/agent-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "customer-support"
+    ],
+    "updatedAt": "2026-10-19"
+  },
+  {
+    "id": "tartinerlabs-skills",
+    "name": "skills",
+    "description": "20 free agent skills for Claude Code, Codex, Cursor, OpenCode and Antigravity: design and accessibility reviews, App Store launches, safer commits and PRs, security checks and tidier code.",
+    "url": "https://github.com/tartinerlabs/skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "accessibility",
+      "agent-skills",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "id": "deorbiting-scenes-skill",
+    "name": "scenes-skill",
+    "description": "Agent Skill for Claude Code, Codex and Cursor: find and render finished motion graphics from scenes.design",
+    "url": "https://github.com/Deorbiting/scenes-skill",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "nikharbechan441-agent-skills",
+    "name": "agent-skills",
+    "description": "Open-source Agent Skills for Antigravity, Claude Code & Cursor: 3PL invoice auditing, Cloudflare Workers ship gates, pre-build stress testing, and cTrader 5.10 C# guards.",
+    "url": "https://github.com/nikharbechan441/agent-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "faudzanulhakim-slopbane",
+    "name": "slopbane",
+    "description": "Anti-AI-slop skill for AI coding agents: a detector, design gates, reference research, and build discipline so generated UI, code, and copy do not read as an AI template.",
+    "url": "https://github.com/faudzanulhakim/slopbane",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "anti-slop"
+    ],
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "hqzhon-agent-skills-wiki",
+    "name": "agent-skills-wiki",
+    "description": "Hand-picked, installable agent skills (SKILL.md) for Claude Code, Codex, Cursor & Gemini CLI — mined from X 3× daily, 240+ and growing. | 从 X 每天三次挖掘、人工筛选的优质 Agent Skills，每条附场景、安装方式和原帖。",
+    "url": "https://github.com/hqzhon/agent-skills-wiki",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-tools"
+    ],
+    "updatedAt": "2026-11-14"
+  },
+  {
+    "id": "edheltzel-do-skills",
+    "name": "Do-Skills",
+    "description": "Agent skills for Claude Code, Codex, Cursor, and Pi. 87 curated SKILL.md workflows for coding agents, installed globally or by project stack.",
+    "url": "https://github.com/edheltzel/Do-Skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "agentic-workflows",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "alivirgo-major-ai-skills",
+    "name": "Major-AI-Skills",
+    "description": "Installable agentic skills (SKILL.md) for Claude Code, Cursor, Codex, Gemini & Antigravity — 292+ product, efficiency, and common-sense skills. npx major-ai-skills",
+    "url": "https://github.com/alivirgo/Major-AI-Skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "agentic-skills",
+      "ai-agent-skills"
+    ],
+    "updatedAt": "2026-11-23"
+  },
+  {
+    "id": "mikeclintonai-zeroshot-skills",
+    "name": "zeroshot-skills",
+    "description": "12 spec-compliant SKILL.md agent skills for Zero Shot — promptcraft pre-flight, PR polishing, diplomatic code reviews, postmortems, release notes, and more.",
+    "url": "https://github.com/MikeClintonAI/zeroshot-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-writing",
+      "claude-skills"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "raveendi-skilloadout",
+    "name": "Skilloadout",
+    "description": "12,000+ AI agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI & Copilot — license-checked, safety-scanned, auto-updated every Friday. Use it as a Claude Code plugin marketplace or an MCP server.",
+    "url": "https://github.com/RaveenDi/Skilloadout",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-coding"
+    ],
+    "updatedAt": "2026-11-06"
+  },
+  {
+    "id": "hotskillsdev-awesome-agent-skills",
+    "name": "awesome-agent-skills",
+    "description": "An awesome list of agent skills (SKILL.md) for Claude Code, Codex, Cursor, Gemini CLI and more, updated every day and ranked by real growth on HotSkills.dev.",
+    "url": "https://github.com/hotskillsdev/awesome-agent-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agent-skills",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "s-cyancat-paper-reading-skill",
+    "name": "paper-reading-skill",
+    "description": "Multilingual Agent Skill (SKILL.md) for arXiv/PDF paper discovery (HF + OpenAlex), 4-layer reading companion, HD figure extraction & Obsidian archiving. Zero pip deps.",
+    "url": "https://github.com/s-cyancat/paper-reading-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "academic-research",
+      "agent-skills",
+      "ai-research"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "abdulrahimabid96-hue-backlink-brand-mention-builder",
+    "name": "backlink-brand-mention-builder",
+    "description": "End-to-end white-hat link building, guest post writing & AI citation (GEO/AISEO) SKILL.md workflow for Claude Co-Work, Claude Code, Grok Bot, Cursor, Codex & Gemini CLI.",
+    "url": "https://github.com/abdulrahimabid96-hue/backlink-brand-mention-builder",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "aiseo",
+      "brand-mentions"
+    ],
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "id": "devbox-zero-ops-agent-skills",
+    "name": "agent-skills",
+    "description": "5 zero-dependency SKILL.md agent skills (Python stdlib & Node.js built-ins): perp funding arbitrage, multi-chain wallet monitor, 22 zero-key primary APIs, LLM cost optimizer, and FDA/ISO/AS9100D compliance auditor.",
+    "url": "https://github.com/devbox-zero-ops/agent-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "claude-code",
+      "codex"
+    ],
+    "updatedAt": "2026-11-25"
+  },
+  {
+    "id": "vorivant-shopify-theme-check-fix-skill",
+    "name": "shopify-theme-check-fix-skill",
+    "description": "Agent skill (SKILL.md) for Claude Code; should also load in Cursor per Cursor's docs (not yet run there). Runs Shopify Theme Check on a Liquid theme, fixes the safe offenses with minimal diffs and lists the risky ones for you to decide. Free, MIT, no scripts. Independent project, not affiliated with Shopify, Anthropic or Cursor.",
+    "url": "https://github.com/Vorivant/shopify-theme-check-fix-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "claude-code"
+    ],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "zaynelovecraft-yt-skill-mcp",
+    "name": "yt-skill-mcp",
+    "description": "MCP server & CLI that extracts YouTube transcripts and compiles them into structured Cursor SKILL.md workflows",
+    "url": "https://github.com/zaynelovecraft/yt-skill-mcp",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "ai-agents",
+      "cursor",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-01"
+  },
+  {
+    "id": "mxyhi-ok-skills",
+    "name": "ok-skills",
+    "description": "Curated AI coding agent skills and AGENTS.md playbooks for Codex, Claude Code, Cursor, OpenClaw, and other SKILL.md-compatible tools.",
+    "url": "https://github.com/mxyhi/ok-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "agents-md",
+      "ai"
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "nguyentan510-project-os",
+    "name": "project-os",
+    "description": "Quy tắc triển khai dự án cho solo dev + nhiều AI (Claude Code, Codex, Antigravity, Cursor): skill SKILL.md + khung Ngày 0, mã xuyên suốt, 8 luật cứng do máy chặn. Cài: npx -y @nguyentan0510/project-os",
+    "url": "https://github.com/nguyentan510/project-os",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "ai-coding"
+    ],
+    "updatedAt": "2026-11-10"
+  },
+  {
+    "id": "ces107-agent-forge",
+    "name": "agent-forge",
+    "description": "Free agent skills and Claude Code plugins: launch-check (pre-launch audit of any URL: exposed keys, open database, SEO, phone design) and done-gate (no \"done\" until the tests pass). SKILL.md format for Claude Code, Codex, Cursor and Copilot.",
+    "url": "https://github.com/Ces107/agent-forge",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skill",
+      "agent-skills",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-10-23"
+  },
+  {
+    "id": "erfnzdeh-arvancloud-agent-skill",
+    "name": "arvancloud-agent-skill",
+    "description": "Unofficial Agent Skill for Claude Code and other SKILL.md-compatible agents, driving ArvanCloud's APIs (CDN, DNS, IaaS, Object Storage, Edge, CaaS, VOD/Live/Video Ads) and Let's Encrypt DNS-01 certs via acme.sh.",
+    "url": "https://github.com/erfnzdeh/arvancloud-agent-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "acme-sh",
+      "agent-skill",
+      "agent-skills"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "tseringyuu-anyviz",
+    "name": "anyviz",
+    "description": "Data visualization for coding agents",
+    "url": "https://github.com/TseringYuu/anyviz",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "ai",
+      "ai-agent",
+      "charts"
+    ],
+    "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "ddzyx-qiuxiaoce-football-data",
+    "name": "qiuxiaoce-football-data",
+    "description": "球小策官方开源足球数据集与 AI Agent Skill。每日自动化更新五大联赛与欧冠赛前量化数据与赛后比分比对，支持创作者 API 快速调用。",
+    "url": "https://github.com/ddzyx/qiuxiaoce-football-data",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skill",
+      "ai-prediction",
+      "champions-league"
+    ],
+    "updatedAt": "2026-11-20"
+  },
+  {
+    "id": "vincentchuwaichow-vanguard-frontier-agentic",
+    "name": "vanguard-frontier-agentic",
+    "description": "Curated marketplace of AI skills, agents, and rules for cloud, zero-trust, and compliance-aware engineering - works with Claude Code, Codex, Cursor, Copilot, and more.",
+    "url": "https://github.com/VincentChuWaiChow/vanguard-frontier-agentic",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents-framework",
+      "asia-cloud-provider"
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "jiuyue-sky-ww-auto-model-extractor-skill",
+    "name": "ww-auto-model-extractor-skill",
+    "description": "[非官方]《鸣潮》（Wuthering Waves）正式服角色风格化贴图审计、Blender 卡渲动作表情展示与标准化 UE 交接管线 — 跨平台 Agent Skill (SKILL.md) & 独立 CLI",
+    "url": "https://github.com/JiuYue-sky/ww-auto-model-extractor-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "3d-pipeline",
+      "agent-skill",
+      "blender"
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "adamanz-grok-bot-skill",
+    "name": "grok-bot-skill",
+    "description": "Cursor / Agent Skill to chat with Grok Bot teammates and create new Grok Bots from the CLI",
+    "url": "https://github.com/adamanz/grok-bot-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skill",
+      "agent-skills",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-11-28"
+  },
+  {
+    "id": "supermanadam007-countly-cz-ai-skill",
+    "name": "countly-cz-ai-skill",
+    "description": "AI agent skill: all Czech financial calculators from countly.cz — HPP, OSVČ, mortgage, retirement, BMI. Works with Cursor, Claude, ChatGPT and any AI agent.",
+    "url": "https://github.com/SupermanAdam007/countly-cz-ai-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "ai-agent",
+      "calculator",
+      "chatgpt"
+    ],
+    "updatedAt": "2026-11-06"
+  },
+  {
+    "id": "alexander-danilenko-cortex-claude-code-plugins",
+    "name": "cortex-claude-code-plugins",
+    "description": "Opinionated AI Coding Skills for AI coding agents",
+    "url": "https://github.com/alexander-danilenko/cortex-claude-code-plugins",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "ai-skill",
+      "ai-skills",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "id": "0xfnzero-solana-bot-dev-skills",
+    "name": "solana-bot-dev-skills",
+    "description": "Agent skills for Codex, Claude Code, Cursor, and other coding agents building Solana bots with FnZero streamer, parser, trading, and safekey SDKs.",
+    "url": "https://github.com/0xfnzero/solana-bot-dev-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "0xfnzero",
+      "ai-skills",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "rollinggo-ai-rollinggo-hotel-skill-global",
+    "name": "rollinggo-hotel-skill-global",
+    "description": "Global 2 million hotels Booking + Price Monitoring + Alert skill. Official skill by RollingGo. Covering 200+ countries and regions. Supporting credit card, full order tracking, and 24/7 customer support.",
+    "url": "https://github.com/RollingGo-AI/rollinggo-hotel-skill-global",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "agent-tools",
+      "ai-tools"
+    ],
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "rollinggo-ai-rollinggo-hotel-skill-cn",
+    "name": "rollinggo-hotel-skill-cn",
+    "description": "全球酒店预订&低价监控提醒Skill，200万+精选酒店，独家优惠价格，让你的Agent轻松预订品质酒店，支持支付宝下单+查询历史订单，24 小时客服支持，全天候响应。",
+    "url": "https://github.com/RollingGo-AI/rollinggo-hotel-skill-cn",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skill",
+      "agent-toolkit",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "marconasi-ai-skills",
+    "name": "AI-Skills",
+    "description": "A curated collection of  150+ specialized AI Skills for software development, frontend, backend, automation, UI/UX, SEO, and DevOps. Each skill encapsulates a focused capability: generating code, templates, scripts, and production-ready workflows.",
+    "url": "https://github.com/MarcoNasi/AI-Skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "ai-skills",
+      "claude-code",
+      "claude-skills"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "isarman-scientific-fa-translation-skill",
+    "name": "scientific-fa-translation-skill",
+    "description": "Cursor skill: academic English → scientific Persian. Print-ready RTL PDFs (XeLaTeX). Linux/macOS.",
+    "url": "https://github.com/isArman/scientific-fa-translation-skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "academic",
+      "cursor",
+      "cursor-skill"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "zerolu-ultimate-ai-media-generator-skill",
+    "name": "Ultimate-AI-Media-Generator-Skill",
+    "description": "Open-source ai image generator skill and ai video generator skill for Codex, Claude Code, OpenClaw, Cursor, and more. Powered by   CyberBara API with Nano Banana, Sora 2, Seedance, and Kling support. No need to master prompt, this skill optimize your prompt for all kinds of creations like slides, anime and much more.",
+    "url": "https://github.com/ZeroLu/Ultimate-AI-Media-Generator-Skill",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "claude-code-skill",
+      "codex-skill",
+      "cursor-skill"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "opacedigitalagency-ai-ui-ux-motion-engine",
+    "name": "ai-ui-ux-motion-engine",
+    "description": "AI website design, UI/UX, motion graphics and 3D web Agent Skill for Codex, Claude Code, Cursor, Copilot, Antigravity, Gemini, Windsurf and more.",
+    "url": "https://github.com/OpaceDigitalAgency/ai-ui-ux-motion-engine",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "antigravity-skills",
+      "claude-code-skill"
+    ],
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "id": "ppdbxdawj-ai-skills",
+    "name": "ai-skills",
+    "description": "Agent skills collection | Agent 技能合集",
+    "url": "https://github.com/ppdbxdawj/ai-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skill",
+      "ai-art",
+      "ai-image-generation"
+    ],
+    "updatedAt": "2026-09-13"
+  },
+  {
+    "id": "skillnest-dev-polymarket-brief",
+    "name": "polymarket-brief",
+    "description": "Live Polymarket odds for Claude Code, Codex and any SKILL.md agent. Read-only, no API key.",
+    "url": "https://github.com/skillnest-dev/polymarket-brief",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "claude-code",
+      "claude-code-skills"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "123storyfunny-prog-reverse-engineering-skills",
+    "name": "reverse-engineering-skills",
+    "description": "14 standardized AI agent skills (SKILL.md) for reverse engineering on Windows: Ghidra, IDA Pro, x64dbg, OllyDbg, Radare2, Binary Ninja, dnSpy, ILSpy, JD-GUI, JADX, Apktool, Uncompyle6, Frida, and Objection.",
+    "url": "https://github.com/123storyfunny-prog/reverse-engineering-skills",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "watchfor-io-agent-toolkit",
+    "name": "agent-toolkit",
+    "description": "Agent tooling for WatchFor uptime & infrastructure monitoring — AGENTS.md, agent skills (SKILL.md), plugin manifest and MCP config for watchfor.io (REST API, MCP, A2A).",
+    "url": "https://github.com/watchfor-io/agent-toolkit",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "a2a",
+      "agent-skills",
+      "agents-md"
+    ],
+    "updatedAt": "2026-11-27"
+  },
+  {
+    "id": "nikhil-vibing-master-skills",
+    "name": "master-skills",
+    "description": "Creative Master Skills: Agent Skills (SKILL.md) for Claude, built on the methods of proven masters: product & UX design, design workflow, brand identity, advertising, copywriting, strategy and research. Install as Claude Code plugins or upload to claude.ai.",
+    "url": "https://github.com/nikhil-vibing/master-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "advertising",
+      "agent-skills",
+      "ai-agents"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "ironblock-skills",
+    "name": "skills",
+    "description": "Agent skills with SKILL.md files; first: writing-plain-english",
+    "url": "https://github.com/ironblock/skills",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "acus9345-triggerspec",
+    "name": "triggerspec",
+    "description": "Offline trigger tests, routing regression diffs, description-collision reports and deep lint for Agent Skills (SKILL.md).",
+    "url": "https://github.com/acus9345/triggerspec",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "claude-code",
+      "lint"
+    ],
+    "updatedAt": "2026-11-11"
+  },
+  {
+    "id": "marid5-agent-skills",
+    "name": "agent-skills",
+    "description": "Skills for coding agents, from real cases: plain SKILL.md files your agent reads and follows.",
+    "url": "https://github.com/Marid5/agent-skills",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-11-25"
+  },
+  {
+    "id": "integrityauthority-office-agent-skills",
+    "name": "office-agent-skills",
+    "description": "Agent Skills for Microsoft Office (Windows) and Microsoft 365: live document editing over COM and read-only Graph search. Portable SKILL.md plus a thin Python layer, for Hermes Agent, Claude Code and AgentPlaybooks.",
+    "url": "https://github.com/integrityauthority/office-agent-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "claude-code",
+      "com-automation"
+    ],
+    "updatedAt": "2026-10-26"
+  },
+  {
+    "id": "yanghhu-miragea-voiceover-skills",
+    "name": "miragea-voiceover-skills",
+    "description": "AI voiceover & subtitle Agent Skills (SKILL.md) for Claude Code, Codex, OpenClaw — talking-head, movie recap, e-commerce, digital human, ads, audiobook. Powered by Miragea.",
+    "url": "https://github.com/yanghhu/miragea-voiceover-skills",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-dubbing",
+      "ai-voiceover"
+    ],
+    "updatedAt": "2026-11-09"
+  },
+  {
+    "id": "yaooqinn-skillchecker",
+    "name": "skillchecker",
+    "description": "Lint agent skill files (SKILL.md) against the open Agent Skills spec and per-host rules. Runs locally, in GitHub Actions and in Azure Pipelines.",
+    "url": "https://github.com/yaooqinn/skillchecker",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "lee2277-t-skill-library",
+    "name": "skill-library",
+    "description": "本机 agent 技能库：106 个技能目录、14 个分类；合集子技能合计 180 个 SKILL.md，按路径读取",
+    "url": "https://github.com/Lee2277-t/skill-library",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "flexlug-ssh-session",
+    "name": "ssh-session",
+    "description": "Persistent SSH sessions for AI coding agents: one live connection per named session, so cwd, env vars, venvs and background jobs survive between tool calls. Agent Skill (SKILL.md) + stdlib-only Python driver",
+    "url": "https://github.com/Flexlug/ssh-session",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-skills",
+      "ai-agents",
+      "automation"
+    ],
+    "updatedAt": "2026-09-06"
+  },
+  {
+    "id": "refracthub-uncensored-ai-api",
+    "name": "uncensored-ai-api",
+    "description": "Uncensored and abliterated AI models (GLM, DeepSeek, Kimi, Qwen, Gemma) through one OpenAI- and Anthropic-compatible API. Includes a SKILL.md for coding agents.",
+    "url": "https://github.com/RefractHub/uncensored-ai-api",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "abliterated-models",
+      "ai-agent",
+      "anthropic-compatible"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "njprovk-workroom-agent",
+    "name": "workroom-agent",
+    "description": "Desktop AI coding agent that runs models on your own GPU with llama.cpp, Ollama, Strata or any OpenAI-compatible server, or connect OpenRouter. Reads and edits your code with per-action approvals, diffs and undo. MCP tools, subagents, SKILL.md skills, phone notifications. Windows, macOS, Linux.",
+    "url": "https://github.com/NjProVk/workroom-agent",
+    "tags": [
+      "GitHub",
+      "Skill",
+      "agent-harness",
+      "agent-skills",
+      "ai-agent"
+    ],
+    "updatedAt": "2026-12-03"
+  },
+  {
+    "id": "gasyoun-agents-skills-public",
+    "name": "agents-skills-public",
+    "description": "Safe public cut of the agents-skills estate: 314 safety-vetted SKILL.md playbooks for AI coding harnesses",
+    "url": "https://github.com/gasyoun/agents-skills-public",
+    "tags": [
+      "GitHub",
+      "Skill"
+    ],
+    "updatedAt": "2026-10-26"
+  }
+]

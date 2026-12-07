@@ -1,1 +1,578 @@
-[]
+[
+  {
+    "id": "mcpjam-inspector",
+    "name": "inspector",
+    "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
+    "url": "https://github.com/MCPJam/inspector",
+    "tags": [
+      "GitHub",
+      "anthropic",
+      "chatgpt",
+      "cicd",
+      "debugger"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "ai-kaiva-postgres-mcp",
+    "name": "postgres-mcp",
+    "description": "A maintained, read-only PostgreSQL MCP server. Drop-in replacement for the archived @modelcontextprotocol/server-postgres.",
+    "url": "https://github.com/ai-kaiva/postgres-mcp",
+    "tags": [
+      "GitHub",
+      "claude",
+      "cursor",
+      "gemini-cli-extension",
+      "mcp"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "basementstudio-xmcp",
+    "name": "xmcp",
+    "description": "The TypeScript MCP framework",
+    "url": "https://github.com/basementstudio/xmcp",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "framework",
+      "mcp",
+      "mcp-framework"
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "lm203688-healthlens",
+    "name": "healthlens",
+    "description": "HealthLens — 中西医融合健康管理平台 + MCP server (healthlens-mcp). HTTP endpoint https://healthlens.cc/api/v1/mcp",
+    "url": "https://github.com/lm203688/healthlens",
+    "tags": [
+      "GitHub",
+      "fastapi",
+      "health",
+      "healthcare-ai",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "snyk-agent-scan",
+    "name": "agent-scan",
+    "description": "Security scanner for AI agents, MCP servers and agent skills.",
+    "url": "https://github.com/snyk/agent-scan",
+    "tags": [
+      "GitHub",
+      "agent",
+      "ai",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "agentsafe-ai-tooltrust-directory",
+    "name": "tooltrust-directory",
+    "description": "Trust layer for AI Agents. A curated registry of secure tools and MCP servers with A-F risk grading.",
+    "url": "https://github.com/AgentSafe-AI/tooltrust-directory",
+    "tags": [
+      "GitHub",
+      "agent-safety",
+      "ai-security",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "microsoft-mcp-for-beginners",
+    "name": "mcp-for-beginners",
+    "description": "This open-source curriculum introduces the fundamentals of Model Context Protocol (MCP) through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for developers, it focuses on practical techniques for building modular, scalable, and secure AI workflows from session setup to service orchestration.",
+    "url": "https://github.com/microsoft/mcp-for-beginners",
+    "tags": [
+      "GitHub",
+      "csharp",
+      "java",
+      "javascript",
+      "javascript-applications"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "mtnvencenzo-cezzis-com-cocktails-mcp",
+    "name": "cezzis-com-cocktails-mcp",
+    "description": "MCP server (http-streamable) for the Cezzis.Com website project written in Golang.  Supports tools access to cocktail data and for managing a users own account using OAuth device activation flows.",
+    "url": "https://github.com/mtnvencenzo/cezzis-com-cocktails-mcp",
+    "tags": [
+      "GitHub",
+      "auth0",
+      "go",
+      "grpc",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-09-12"
+  },
+  {
+    "id": "dmontgomery40-bambu-printer-mcp",
+    "name": "bambu-printer-mcp",
+    "description": "MCP server for Bambu Lab 3D printers — STL manipulation, BambuStudio  or FULU/orca slicing, Blender MCP integration, and direct printer control",
+    "url": "https://github.com/DMontgomery40/bambu-printer-mcp",
+    "tags": [
+      "GitHub",
+      "3d-printing",
+      "3js",
+      "3mf",
+      "bambu-cli"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "dmontgomery40-mcp-3d-printer-server",
+    "name": "mcp-3D-printer-server",
+    "description": "Connects MCP to major 3D printer APIs (Orca, FULU's Orca/Bambu, OctoPrint, Klipper, Duet, Repetier, Prusa, Creality). Control prints, monitor status, and perform advanced STL operations like scaling, rotation, sectional editing, and base extension. Includes slicing and visualization.",
+    "url": "https://github.com/DMontgomery40/mcp-3D-printer-server",
+    "tags": [
+      "GitHub",
+      "3d-printing",
+      "3mf",
+      "bambu-lab",
+      "bambu-studio"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "falldownthesystem-converse",
+    "name": "converse",
+    "description": "Converse MCP Server",
+    "url": "https://github.com/FallDownTheSystem/converse",
+    "tags": [
+      "GitHub",
+      "ai",
+      "llm",
+      "mcp",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "neopric-inc-neoapps-ai-codegenerator",
+    "name": "NeoApps.AI-CodeGenerator",
+    "description": "NeoApps.AI enables businesses to build AI workers, automate workflows, and generate production-ready applications using natural language. Connect company knowledge, integrations, and business processes into a unified platform where intelligence, automation, and software work together to transform expertise into scalable digital products.",
+    "url": "https://github.com/Neopric-Inc/NeoApps.AI-CodeGenerator",
+    "tags": [
+      "GitHub",
+      "agentbuilder",
+      "agenticai",
+      "aiagents",
+      "aiagentsframework"
+    ],
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "id": "nightmarquee-nightmarquee-mcp",
+    "name": "nightmarquee-mcp",
+    "description": "Cinematic website designs with build prompts and starters, plus a check for AI-look problems. Add one address: https://mcp.nightmarquee.com/mcp",
+    "url": "https://github.com/nightmarquee/nightmarquee-mcp",
+    "tags": [
+      "GitHub",
+      "ai",
+      "claude",
+      "claude-code",
+      "cursor"
+    ],
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "id": "shoka-jp-obd2-mcp",
+    "name": "obd2-mcp",
+    "description": "MCP server that lets AI assistants read your car through an ELM327 adapter: trouble codes, live data, freeze frame. One-file Claude Desktop extension; mock vehicle included, no hardware needed.",
+    "url": "https://github.com/shoka-jp/obd2-mcp",
+    "tags": [
+      "GitHub",
+      "ai",
+      "automotive",
+      "car",
+      "claude"
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "ak10082247-max-agentfuel402",
+    "name": "agentfuel402",
+    "description": "AgentFuel402 — B2B, E-Commerce & Developer Consumable Data Factory (Apify PPE + Dual-Chain x402 + MCP)",
+    "url": "https://github.com/ak10082247-max/agentfuel402",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "apify-actor",
+      "data-extraction",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-11-25"
+  },
+  {
+    "id": "godatcode-praesidio",
+    "name": "Praesidio",
+    "description": "A security layer for MCP (Model Context Protocol) servers",
+    "url": "https://github.com/Godatcode/Praesidio",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-11-02"
+  },
+  {
+    "id": "proofage-mcp",
+    "name": "mcp",
+    "description": "Plugin for Cursor and Claude Code and tool reference for the hosted ProofAge MCP server (KYC and age verification). The server source is not public.",
+    "url": "https://github.com/ProofAge/mcp",
+    "tags": [
+      "GitHub",
+      "age-verification",
+      "claude-code-plugin",
+      "cursor-plugin",
+      "eudi-wallet"
+    ],
+    "updatedAt": "2026-11-22"
+  },
+  {
+    "id": "alexferrari88-email-mcp-core",
+    "name": "email-mcp-core",
+    "description": "A fast, lightweight, self-hosted IMAP/SMTP MCP server written in Go. Read, search and send email from ChatGPT, Codex, Claude and other MCP clients.",
+    "url": "https://github.com/alexferrari88/email-mcp-core",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "chatgpt",
+      "claude",
+      "codex"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "niels-emmer-cyd4agents",
+    "name": "cyd4agents",
+    "description": "Self-contained agent display and touch surface on an ESP32 CYD - the board runs an MCP server, renders declarative screens and returns taps in one call. No laptop or daemon.",
+    "url": "https://github.com/niels-emmer/cyd4agents",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "c",
+      "embedded",
+      "esp-idf"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "nhkameda-noergo",
+    "name": "noergo",
+    "description": "The whiteboard for your AI agents: talk to ChatGPT, Claude or Grok and watch the mind map draw itself. Boards, columns, cards and mind maps over a remote MCP server. Open source and self-hostable (AGPL-3.0).",
+    "url": "https://github.com/nhkameda/noergo",
+    "tags": [
+      "GitHub",
+      "agpl",
+      "ai-agents",
+      "chatgpt",
+      "claude"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "synit-io-forti-intelligence",
+    "name": "forti-intelligence",
+    "description": "Forti Intelligence is an open-source, self-hosted Model Context Protocol (MCP) server that connects your AI assistant to FortiManager and optional FortiAnalyzer",
+    "url": "https://github.com/synit-io/forti-intelligence",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "feenlace-mcp-1c",
+    "name": "mcp-1c",
+    "description": "MCP server for 1С:Enterprise — AI assistant sees your configuration and generates accurate BSL code. One binary, zero dependencies, 19 tools.",
+    "url": "https://github.com/feenlace/mcp-1c",
+    "tags": [
+      "GitHub",
+      "1c",
+      "1c-enterprise",
+      "ai",
+      "ai-assistant"
+    ],
+    "updatedAt": "2026-12-04"
+  },
+  {
+    "id": "giulioder-re-call",
+    "name": "RE-call",
+    "description": "Persistent memory for Claude Code, Codex and other AI agents: an open-source MCP memory server on a local SQLite file or your own Postgres. Every hit carries a verdict, confidence and source, and search abstains when nothing clears a threshold calibrated on your store.",
+    "url": "https://github.com/GiulioDER/RE-call",
+    "tags": [
+      "GitHub",
+      "abstention",
+      "agent-memory",
+      "ai-agents",
+      "claude"
+    ],
+    "updatedAt": "2026-12-06"
+  },
+  {
+    "id": "7eeeshan-counterparty-mcp",
+    "name": "counterparty-mcp",
+    "description": "Pay-per-call counterparty due-diligence MCP server: OFAC sanctions, SEC filings, financials, LEI. x402 USDC.",
+    "url": "https://github.com/7eeeshan/counterparty-mcp",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "base",
+      "cloudflare-workers",
+      "due-diligence"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "totallynotahackertrustmeiamadolphin-boardproof",
+    "name": "boardproof",
+    "description": "An MCP server for PCB design in which nothing counts as finished unless a machine-checked gate says so.",
+    "url": "https://github.com/TotallyNotAHackerTrustMeIAmADolphin/boardproof",
+    "tags": [
+      "GitHub",
+      "eda",
+      "kicad",
+      "mcp",
+      "model-context-protocol"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "didroai-sap-ui-mcp",
+    "name": "sap-ui-mcp",
+    "description": "MCP server, CLI and SDK that let AI agents see and interact with SAP GUI, Web GUI and Fiori screens.",
+    "url": "https://github.com/DidroAI/sap-ui-mcp",
+    "tags": [
+      "GitHub",
+      "agent-skills",
+      "ai-agents",
+      "browser-automation",
+      "chrome-extension"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "maxlinux2000-maple-cpu-only",
+    "name": "Maple-CPU-ONLY",
+    "description": "A tool to streamline installing and running the Maple-preview AI model locally, pre-integrated with Model Context Protocol (MCP) servers to extend the model's capabilities with tools.",
+    "url": "https://github.com/maxlinux2000/Maple-CPU-ONLY",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-11-09"
+  },
+  {
+    "id": "shutrup-tacto-mcp",
+    "name": "tacto-mcp",
+    "description": "Remote MCP server for Tacto — log time on Trello cards and read reports from Claude, ChatGPT, Cursor, and VS Code.",
+    "url": "https://github.com/shutrup/tacto-mcp",
+    "tags": [
+      "GitHub",
+      "chatgpt",
+      "claude",
+      "cursor",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-26"
+  },
+  {
+    "id": "sunerpy-codegraph-rust",
+    "name": "codegraph-rust",
+    "description": "Deterministic tree-sitter + SQLite/FTS5 code knowledge graph for coding agents and developers: symbols, calls and dependencies over a CLI, an MCP server and a local browser viewer. No AI/LLM inside; byte-stable output.",
+    "url": "https://github.com/sunerpy/codegraph-rust",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "call-graph",
+      "claude-code",
+      "cli"
+    ],
+    "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "meanusarcanus-mcp-technical-verification",
+    "name": "mcp-technical-verification",
+    "description": "Deterministic technical verification MCP server & Apify Standby Actor (SPF/DMARC/MX DNS audits, live TLS inspection, HTTP webhooks, DNSBL spam checks, AI bot firewall, subdomain takeover) with x402 Base USDC micropayments",
+    "url": "https://github.com/meanusarcanus/mcp-technical-verification",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "apify",
+      "claude",
+      "cursor"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "hproxy-com-free-proxy-list",
+    "name": "free-proxy-list",
+    "description": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+    "url": "https://github.com/hproxy-com/free-proxy-list",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "anonymous-proxy",
+      "free-proxies",
+      "free-proxy"
+    ],
+    "updatedAt": "2026-12-05"
+  },
+  {
+    "id": "skulitom-nestbolt",
+    "name": "Nestbolt",
+    "description": "Free, open-source 2D nesting for fixed sheets: laser, CNC, plasma, waterjet and fabric. SVG/DXF in and out, part-in-part, several sheets. Runs in your browser (nothing uploaded), on the command line and as an MCP server. Built on sparrow and jagua-rs.",
+    "url": "https://github.com/skulitom/Nestbolt",
+    "tags": [
+      "GitHub",
+      "2d-nesting",
+      "bin-packing",
+      "cnc",
+      "cutting-optimization"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "aletheore-aletheore",
+    "name": "Aletheore",
+    "description": "Open source (AGPL-3.0) evidence-grounded repository audit CLI - deterministic scanner, MCP server, live dashboard, and a GitHub Action that posts PR diffs.",
+    "url": "https://github.com/Aletheore/Aletheore",
+    "tags": [
+      "GitHub",
+      "agpl-3",
+      "code-review",
+      "dependency-vulnerabilities",
+      "github-actions"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "n8n-io-n8n",
+    "name": "n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "url": "https://github.com/n8n-io/n8n",
+    "tags": [
+      "GitHub",
+      "ai",
+      "apis",
+      "automation",
+      "cli"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "yklovepython-halfsize",
+    "name": "halfsize",
+    "description": "Compress, shrink or reduce any video (MP4, MOV, MKV) to a target size limit for Discord (10 MB), WhatsApp (16 MB), WeChat (20 MB) and for email attachments (18 MB). A local CLI for video compression with FFmpeg: single .exe on Windows, or npm. Two-pass encoding, HDR tone-mapping, and VMAF/SSIM prove the quality held.",
+    "url": "https://github.com/YKLovePython/halfsize",
+    "tags": [
+      "GitHub",
+      "cli",
+      "compress-mp4",
+      "compress-video",
+      "discord"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "ajitpratap0-gosqlx",
+    "name": "GoSQLX",
+    "description": "Pure-Go SQL parser, formatter, linter and security scanner for 8 dialects. Zero-copy, race-free, with an LSP and MCP server.",
+    "url": "https://github.com/ajitpratap0/GoSQLX",
+    "tags": [
+      "GitHub",
+      "ast",
+      "cli",
+      "go",
+      "golang"
+    ],
+    "updatedAt": "2026-11-15"
+  },
+  {
+    "id": "chromedevtools-chrome-devtools-mcp",
+    "name": "chrome-devtools-mcp",
+    "description": "Chrome DevTools for coding agents",
+    "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+    "tags": [
+      "GitHub",
+      "browser",
+      "chrome",
+      "chrome-devtools",
+      "debugging"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "zhouxiaoka-autoclip",
+    "name": "autoclip",
+    "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "tags": [
+      "GitHub",
+      "ai-agent",
+      "ai-video-editor",
+      "claude-code",
+      "content-repurposing"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "jackulau-coding-sh",
+    "name": "coding.sh",
+    "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+    "url": "https://github.com/jackulau/coding.sh",
+    "tags": [
+      "GitHub",
+      "agent-evals",
+      "agent-observability",
+      "ai-agents",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "jsonbored-metagraphed",
+    "name": "metagraphed",
+    "description": "Bittensor didn't ship with a map. We drew one — chain-direct block explorer, developer registry, and an agent toolkit built right in.",
+    "url": "https://github.com/JSONbored/metagraphed",
+    "tags": [
+      "GitHub",
+      "agent-skills",
+      "bittensor",
+      "bittensor-cli",
+      "bittensor-docs"
+    ],
+    "updatedAt": "2026-11-09"
+  },
+  {
+    "id": "svetlovtech-capsa",
+    "name": "capsa",
+    "description": "Memory and knowledge base for AI agents: OKF markdown bundles on one HelixDB server, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. Self-hosted: one binary, one server, plaintext, Apache-2.0.",
+    "url": "https://github.com/svetlovtech/capsa",
+    "tags": [
+      "GitHub",
+      "agent-memory",
+      "ai-agents",
+      "bm25",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-07"
+  },
+  {
+    "id": "yusong652-itasca-mcp",
+    "name": "itasca-mcp",
+    "description": "MCP server connecting AI agents to ITASCA engines (PFC, FLAC, 3DEC, MPoint, MassFlow) — run geotechnical & geomechanics simulations through natural conversation",
+    "url": "https://github.com/yusong652/itasca-mcp",
+    "tags": [
+      "GitHub",
+      "3dec",
+      "ai-agent",
+      "claude",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-07"
+  }
+]
