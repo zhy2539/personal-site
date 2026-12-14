@@ -1,1 +1,626 @@
-[]
+[
+  {
+    "id": "mcpjam-inspector",
+    "name": "inspector",
+    "description": "Testing and evaluation platform to chat, inspect, and debug MCP servers, MCP apps, and ChatGPT apps.",
+    "url": "https://github.com/MCPJam/inspector",
+    "tags": [
+      "GitHub",
+      "anthropic",
+      "chatgpt",
+      "cicd",
+      "debugger"
+    ],
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "btwld-nest-mcp",
+    "name": "nest-mcp",
+    "description": "Build Model Context Protocol (MCP) servers, clients, and gateways using the NestJS ecosystem you already know.",
+    "url": "https://github.com/btwld/nest-mcp",
+    "tags": [
+      "GitHub",
+      "mcp",
+      "mcp-client",
+      "mcp-gateway",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-09-23"
+  },
+  {
+    "id": "vl336-regru-cloud-mcp",
+    "name": "regru-cloud-mcp",
+    "description": "Read-only MCP server for Reg.ru Cloud (CloudVPS API): balance, spend detalization, servers & configs. Works with any MCP client.",
+    "url": "https://github.com/vl336/regru-cloud-mcp",
+    "tags": [
+      "GitHub",
+      "cloudvps",
+      "mcp",
+      "modelcontextprotocol",
+      "reg-ru"
+    ],
+    "updatedAt": "2026-11-21"
+  },
+  {
+    "id": "leanmeancleanapps-cleanmodelcontextprotocol",
+    "name": "CleanModelContextProtocol",
+    "description": "A dotnet new template for a Model Context Protocol server using the MCP C# SDK, built with a streamlined Clean Architecture on .NET 10.",
+    "url": "https://github.com/LeanMeanCleanApps/CleanModelContextProtocol",
+    "tags": [
+      "GitHub",
+      "agent-skills",
+      "agents-md",
+      "ai-agents",
+      "aspnetcore"
+    ],
+    "updatedAt": "2026-11-17"
+  },
+  {
+    "id": "containers-kubernetes-mcp-server",
+    "name": "kubernetes-mcp-server",
+    "description": "Model Context Protocol (MCP) server for Kubernetes and OpenShift",
+    "url": "https://github.com/containers/kubernetes-mcp-server",
+    "tags": [
+      "GitHub",
+      "containers",
+      "context",
+      "kubernetes",
+      "kubernetes-mcp"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "ayusman-singhal-mini-browser-mcp",
+    "name": "mini-browser-mcp",
+    "description": "Let Claude (or any MCP client) read and control your own logged-in browser via a local MCP server + browser extension. Guard-railed browser automation.",
+    "url": "https://github.com/Ayusman-Singhal/mini-browser-mcp",
+    "tags": [
+      "GitHub",
+      "agent",
+      "ai-agents",
+      "browser-automation",
+      "browser-control"
+    ],
+    "updatedAt": "2026-11-19"
+  },
+  {
+    "id": "ak10082247-max-agentfuel402",
+    "name": "agentfuel402",
+    "description": "AgentFuel402 — B2B, E-Commerce & Developer Consumable Data Factory (Apify PPE + Dual-Chain x402 + MCP)",
+    "url": "https://github.com/ak10082247-max/agentfuel402",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "apify-actor",
+      "data-extraction",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-11-25"
+  },
+  {
+    "id": "configcat-mcp-server",
+    "name": "mcp-server",
+    "description": "Official ConfigCat Model Context Protocol (MCP) Server ",
+    "url": "https://github.com/configcat/mcp-server",
+    "tags": [
+      "GitHub",
+      "configcat",
+      "feature-flags",
+      "feature-toggle",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-11-02"
+  },
+  {
+    "id": "brightdata-brightdata-mcp",
+    "name": "brightdata-mcp",
+    "description": "A powerful Model Context Protocol (MCP) server that provides an all-in-one solution for public web access.",
+    "url": "https://github.com/brightdata/brightdata-mcp",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "ai-integrations",
+      "anti-bot-detection",
+      "browser-automation"
+    ],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "agentsafe-ai-tooltrust-directory",
+    "name": "tooltrust-directory",
+    "description": "Trust layer for AI Agents. A curated registry of secure tools and MCP servers with A-F risk grading.",
+    "url": "https://github.com/AgentSafe-AI/tooltrust-directory",
+    "tags": [
+      "GitHub",
+      "agent-safety",
+      "ai-security",
+      "mcp",
+      "modelcontextprotocol"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "nanbingxyz-mcpsvr",
+    "name": "mcpsvr",
+    "description": "Discover Exceptional MCP Servers",
+    "url": "https://github.com/nanbingxyz/mcpsvr",
+    "tags": [
+      "GitHub",
+      "mcp-server",
+      "modelcontextprotocol"
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "adamvass-pylos-mcp",
+    "name": "pylos-mcp",
+    "description": "Email MCP server for Gmail, Outlook and any IMAP mailbox, hardened against prompt injection",
+    "url": "https://github.com/adamVass/pylos-mcp",
+    "tags": [
+      "GitHub",
+      "ai-security",
+      "claude",
+      "email",
+      "gmail"
+    ],
+    "updatedAt": "2026-11-30"
+  },
+  {
+    "id": "tableau-tableau-mcp",
+    "name": "tableau-mcp",
+    "description": "Tableau's official MCP Server. Helping agents see and understand data.",
+    "url": "https://github.com/tableau/tableau-mcp",
+    "tags": [
+      "GitHub",
+      "mcp",
+      "mcp-server",
+      "modelcontextprotocol",
+      "tableau"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "nirholas-modelcontextprotocol-name",
+    "name": "modelcontextprotocol.name",
+    "description": "x402 payment facilitator source (TypeScript, EIP-3009 USDC settlement on Base) and the Sperax facilitator listing for the modelcontextprotocol.name domain, so MCP servers can charge AI agents per call.",
+    "url": "https://github.com/nirholas/modelcontextprotocol.name",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "arbitrum",
+      "base",
+      "eip-3009"
+    ],
+    "updatedAt": "2026-12-10"
+  },
+  {
+    "id": "lm203688-healthlens",
+    "name": "healthlens",
+    "description": "HealthLens — 中西医融合健康管理平台 + MCP server (healthlens-mcp). HTTP endpoint https://healthlens.cc/api/v1/mcp",
+    "url": "https://github.com/lm203688/healthlens",
+    "tags": [
+      "GitHub",
+      "fastapi",
+      "health",
+      "healthcare-ai",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "dhruvg0ya1-codeograph",
+    "name": "CodeoGraph",
+    "description": "Grounded answers, change impact and PR review over any codebase: Tree-sitter AST chunks, hybrid BM25 + dense search with reranking, a symbol-level dependency graph, a LangGraph agent with cited answers, and an MCP server. Evaluated in CI.",
+    "url": "https://github.com/dhruvg0ya1/CodeoGraph",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "bm25",
+      "code-analysis",
+      "code-search"
+    ],
+    "updatedAt": "2026-11-21"
+  },
+  {
+    "id": "u9401066-pharmacy-mcp",
+    "name": "pharmacy-mcp",
+    "description": "Pharmacy MCP Server - Drug information, dosage calculators, and interaction checkers via Model Context Protocol",
+    "url": "https://github.com/u9401066/pharmacy-mcp",
+    "tags": [
+      "GitHub"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "mcpelevator-mcpelevator",
+    "name": "mcpelevator",
+    "description": "Self-hosted control plane for MCP servers. Runs stdio, Docker, remote, OpenAPI and GraphQL servers in one container and serves each as an authenticated Streamable HTTP endpoint, with roles, scoped tokens, encrypted secrets, groups and a built-in control MCP.",
+    "url": "https://github.com/mcpelevator/mcpelevator",
+    "tags": [
+      "GitHub",
+      "docker",
+      "fastapi",
+      "llm-tools",
+      "mcp"
+    ],
+    "updatedAt": "2026-12-02"
+  },
+  {
+    "id": "asugan-aseprite-mcp-rust",
+    "name": "aseprite-mcp-rust",
+    "description": "MCP server that lets AI agents draw, animate and export pixel art with Aseprite: 144 tools in a single Rust executable.",
+    "url": "https://github.com/asugan/aseprite-mcp-rust",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "animation",
+      "aseprite",
+      "gamedev"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "bobbydusk-markan-mcp",
+    "name": "markan-mcp",
+    "description": "Markan: free remote MCP server with Steam game data and sales estimates (config and docs)",
+    "url": "https://github.com/BobbyDusk/markan-mcp",
+    "tags": [
+      "GitHub",
+      "gamedev",
+      "gemini-cli-extension",
+      "indie-games",
+      "market-research"
+    ],
+    "updatedAt": "2026-12-08"
+  },
+  {
+    "id": "thomasweidner-flashgate-mcp",
+    "name": "flashgate-mcp",
+    "description": "Portable Go MCP server for controlled filesystem access on Windows and Linux.",
+    "url": "https://github.com/thomasweidner/flashgate-mcp",
+    "tags": [
+      "GitHub",
+      "filesystem",
+      "golang",
+      "linux",
+      "mcp"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "shiawasenahoshi-hd-mcp",
+    "name": "hd-mcp",
+    "description": "Local MCP server that calculates Human Design bodygraphs (Swiss Ephemeris): JSON, text summary and picture for AI assistants",
+    "url": "https://github.com/ShiawasenaHoshi/hd-mcp",
+    "tags": [
+      "GitHub",
+      "human-design",
+      "mcp",
+      "model-context-protocol",
+      "swiss-ephemeris"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "rizwantedx-dot-calculator-mcp-server",
+    "name": "calculator-mcp-server",
+    "description": "Calculator MCP | 10 tools for sales tax, paychecks, loans, car financing, real estate, roofing and boat shipping. Includes a web interface and citable methods.",
+    "url": "https://github.com/rizwantedx-dot/calculator-mcp-server",
+    "tags": [
+      "GitHub",
+      "calculator",
+      "calculator-mcp",
+      "mcp",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "hanenlouati-lecce-flood-aiconnect",
+    "name": "lecce-flood-aiconnect",
+    "description": "Ask about storm flooding on the Lecce coast on your own AI account: TensorPass AI Connect chat + a Python MCP server over real flood-model results and equations.",
+    "url": "https://github.com/Hanenlouati/lecce-flood-aiconnect",
+    "tags": [
+      "GitHub",
+      "aiconnect",
+      "climate-risk",
+      "coastal-flooding",
+      "mcp"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "soflutionltd-rocketwright",
+    "name": "rocketwright",
+    "description": "Rocketwright (formerly Flintrail): browser automation MCP server for AI agents. Drive a real Chromium browser live, record a task once and replay it without an LLM, or replay the site's own API call.",
+    "url": "https://github.com/Soflutionltd/rocketwright",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "browser-automation",
+      "chrome",
+      "claude"
+    ],
+    "updatedAt": "2026-12-01"
+  },
+  {
+    "id": "hatrigt-agent-sandbox",
+    "name": "agent-sandbox",
+    "description": "A cloud sandbox for coding agents, on your own server. Start a run from the dashboard, from any agentic IDE (Cursor, Claude Code, Codex, VS Code), or from a script — it runs in an isolated KVM microVM and streams back live.",
+    "url": "https://github.com/HatriGt/agent-sandbox",
+    "tags": [
+      "GitHub",
+      "agentic-ai",
+      "ai-agents",
+      "ai-coding-assistant",
+      "anthropic"
+    ],
+    "updatedAt": "2026-11-12"
+  },
+  {
+    "id": "paulorsv01-proton-mail-mcp",
+    "name": "proton-mail-mcp",
+    "description": "Self-hosted remote MCP server for Proton Mail on Cloudflare Workers, with a plugin for Claude and ChatGPT. Every change waits for your click.",
+    "url": "https://github.com/paulorsv01/proton-mail-mcp",
+    "tags": [
+      "GitHub",
+      "chatgpt",
+      "claude",
+      "claude-plugin",
+      "cloudflare-workers"
+    ],
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "paulorsv01-spotify-mcp",
+    "name": "spotify-mcp",
+    "description": "Self-hosted Spotify MCP server for ChatGPT, Claude and local clients. Search music, manage the queue and control playback across devices on Cloudflare Workers.",
+    "url": "https://github.com/paulorsv01/spotify-mcp",
+    "tags": [
+      "GitHub",
+      "chatgpt",
+      "claude",
+      "cloudflare-workers",
+      "durable-objects"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "tar1na-biomathkit",
+    "name": "biomathkit",
+    "description": "Reproducible health calculations for AI agents: 95 offline calculators for lab conversions, nutrition, LDL, PhenoAge, growth and sleep via Python, CLI, HTTP API and MCP server. Self-hosted, with traceable equations and references.",
+    "url": "https://github.com/tar1na/biomathkit",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "biohacking",
+      "biomarkers",
+      "fastapi"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "sjoblom-postbook-mcp",
+    "name": "postbook-mcp",
+    "description": "Send articles, PDFs and AI answers to your Kindle as ebooks: Postbook's remote MCP server for Claude, ChatGPT, Grok and Gemini CLI",
+    "url": "https://github.com/sjoblom/postbook-mcp",
+    "tags": [
+      "GitHub",
+      "arxiv",
+      "chatgpt",
+      "claude",
+      "codex"
+    ],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "hyoseokp-spectra-rcwa",
+    "name": "SPECTRA-RCWA",
+    "description": "Differentiable GPU RCWA Solver for PyTorch. Eigendecomposition-free, GPU-batched Fourier modal method with adjoint gradients: 144 solves with gradients in 0.25 s on one RTX 5090, 218x faster than torcwa. For inverse design of gratings and metasurfaces; MCP server for agents.",
+    "url": "https://github.com/hyoseokp/SPECTRA-RCWA",
+    "tags": [
+      "GitHub",
+      "adjoint-method",
+      "color-router",
+      "differentiable-simulation",
+      "diffraction-grating"
+    ],
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "hproxy-com-free-proxy-list",
+    "name": "free-proxy-list",
+    "description": "Free proxy list, verified around the clock: HTTP, HTTPS, SOCKS4 and SOCKS5 proxies with country, anonymity, latency and uptime on every row, updated several times a day. Live list, proxy checker, keyless API and MCP server at hproxy.com.",
+    "url": "https://github.com/hproxy-com/free-proxy-list",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "anonymous-proxy",
+      "free-proxies",
+      "free-proxy"
+    ],
+    "updatedAt": "2026-12-13"
+  },
+  {
+    "id": "sulci-io-sulci-oss",
+    "name": "sulci-oss",
+    "description": "The semantic cache for LLM apps and Agentic AI. Open source, Apache 2.0. sulci.io",
+    "url": "https://github.com/sulci-io/sulci-oss",
+    "tags": [
+      "GitHub",
+      "agents",
+      "ai-agents",
+      "cache",
+      "embeddings"
+    ],
+    "updatedAt": "2026-11-24"
+  },
+  {
+    "id": "amkkoussay-mersad",
+    "name": "Mersad",
+    "description": "MIRSAD (مِرصاد) — a shared, living memory hub for AI agents: bi-temporal facts, first-class decisions, owner-resolved conflicts, and a live graph view. Local-first ",
+    "url": "https://github.com/amkkoussay/Mersad",
+    "tags": [
+      "GitHub",
+      "agent-memory",
+      "ai-agents",
+      "ai-memory",
+      "ai-tools"
+    ],
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "realtydev-omada-mcp",
+    "name": "omada-mcp",
+    "description": "TP-Link Omada MCP server with automatic API discovery, validated read/write tools, network diagnostics, and runtime management for stdio and Docker.",
+    "url": "https://github.com/realtydev/omada-mcp",
+    "tags": [
+      "GitHub",
+      "claude",
+      "homelab",
+      "mcp",
+      "mcp-server"
+    ],
+    "updatedAt": "2026-12-12"
+  },
+  {
+    "id": "n8n-io-n8n",
+    "name": "n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "url": "https://github.com/n8n-io/n8n",
+    "tags": [
+      "GitHub",
+      "ai",
+      "apis",
+      "automation",
+      "cli"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "nxtg-ai-forge-orchestrator",
+    "name": "forge-orchestrator",
+    "description": "NXTG-Forge orchestrator: an MCP server for Claude Code with task orchestration, file locking, knowledge capture and drift detection. Rust. Alpha (Apache-2.0).",
+    "url": "https://github.com/nxtg-ai/forge-orchestrator",
+    "tags": [
+      "GitHub",
+      "agent-orchestration",
+      "ai",
+      "ai-agents",
+      "ai-coding"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "tymec-holoburn",
+    "name": "holoburn",
+    "description": "Burn 3D holograms, tilt images and animations onto DVD-R and Blu-ray discs. Self-hosted, runs in Docker.",
+    "url": "https://github.com/Tymec/holoburn",
+    "tags": [
+      "GitHub",
+      "3d-hologram",
+      "blu-ray",
+      "diffraction",
+      "docker"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "fanzzzd-agent-screen",
+    "name": "agent-screen",
+    "description": "Computer use on dedicated virtual displays. Give every AI agent its own screen to run real apps while you keep your desktop, or click in to take over.",
+    "url": "https://github.com/Fanzzzd/agent-screen",
+    "tags": [
+      "GitHub",
+      "ai-agents",
+      "android",
+      "claude-code",
+      "claude-desktop"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "svetlovtech-capsa",
+    "name": "capsa",
+    "description": "Personal memory and knowledge base for AI agents — one person or a small team: OKF Markdown in one PostgreSQL database you run yourself, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. An Obsidian vault imports as a bundle. Self-hosted: one binary, one database. Apache-2.0.",
+    "url": "https://github.com/svetlovtech/capsa",
+    "tags": [
+      "GitHub",
+      "agent-memory",
+      "ai-agents",
+      "bm25",
+      "claude-code"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "labsai-eddi",
+    "name": "EDDI",
+    "description": "Open-source AI agent management: run agents on your own servers, limit what they may do, require human approval, audit every step. Works with Claude, Codex, Cursor or any MCP client, A2A peers and OpenAI-compatible apps. 19 LLM providers, RAG, memory, multi-agent groups. Java/Quarkus, Apache-2.0.",
+    "url": "https://github.com/labsai/EDDI",
+    "tags": [
+      "GitHub",
+      "a2a",
+      "ai-agents",
+      "ai-orchestration",
+      "chatbot"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "gobuildwp-wordpress-mcp-ai-gobuildwp",
+    "name": "wordpress-mcp-ai-gobuildwp",
+    "description": "GoBuildWP (formerly WPPilot): WordPress MCP server & AI agent for ChatGPT, Claude, Cursor, Codex. Build and edit sites in Elementor and Gutenberg, run SEO, PageSpeed, safe updates, maintenance mode, redirects, backups and security, many sites via GoBuildWP Cloud. Human approval, undo, audit log. Free core; Pro adds WooCommerce and more builders.",
+    "url": "https://github.com/gobuildwp/wordpress-mcp-ai-gobuildwp",
+    "tags": [
+      "GitHub",
+      "ai-agent",
+      "ai-website-builder",
+      "chatgpt",
+      "claude"
+    ],
+    "updatedAt": "2026-12-09"
+  },
+  {
+    "id": "igorganapolsky-thumbgate",
+    "name": "ThumbGate",
+    "description": "ThumbGate Pre-Action Checks, the guardrail and learning layer for Claude Code, deny catastrophic commands and secret leaks by default.",
+    "url": "https://github.com/IgorGanapolsky/ThumbGate",
+    "tags": [
+      "GitHub",
+      "agent-reliability",
+      "ai-agents",
+      "ai-safety",
+      "anthropic"
+    ],
+    "updatedAt": "2026-12-11"
+  },
+  {
+    "id": "skulitom-pixelbolt",
+    "name": "Pixelbolt",
+    "description": "Agent-first pixel art and animation toolkit. JSON recipes to PNG, APNG and sprite atlases via CLI, MCP server and local studio. Zero dependencies. MIT.",
+    "url": "https://github.com/skulitom/Pixelbolt",
+    "tags": [
+      "GitHub",
+      "agent-skills",
+      "ai-agents",
+      "claude-code",
+      "claude-skill"
+    ],
+    "updatedAt": "2026-12-14"
+  },
+  {
+    "id": "royosherove-superglass",
+    "name": "superglass",
+    "description": "Superglass is an MIT-licensed diagram editor for software architecture that runs on your own computer. Draw in your browser and flip to 3D. Simulate load to find the bottleneck. AI agents and scripts edit the same diagrams through a command line, an MCP server or an HTTP API, and the app shows each change live.",
+    "url": "https://github.com/royosherove/superglass",
+    "tags": [
+      "GitHub",
+      "3d",
+      "3d-visualization",
+      "ai-agents",
+      "architecture-diagram"
+    ],
+    "updatedAt": "2026-12-14"
+  }
+]
